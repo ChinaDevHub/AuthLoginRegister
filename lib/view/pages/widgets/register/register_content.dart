@@ -147,6 +147,7 @@ class _RegisterContentState extends State<RegisterContent> {
                     return null;
                   }
                 },
+                obscuringCharacter: '*',
               ),
             ),
             AppSize.s50.verticalSpace,

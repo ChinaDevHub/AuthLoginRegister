@@ -123,28 +123,6 @@ class _LoginPageState extends State<RegisterPage> {
                       },
                     ),
                     AppSize.s30.verticalSpace,
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.start,
-                      children: [
-                        CustomText(
-                          text: AppText.dontHaveAccount,
-                          color: AppColor.black87,
-                          fontSize: AppSize.s16,
-                          fontWeight: AppFontWeight.w500,
-                        ),
-                        TextButton(
-                          onPressed: () {
-                            Go.to(context, RegisterPage());
-                          },
-                          child: CustomText(
-                            text: AppText.registerNow,
-                            color: AppColor.white,
-                            fontSize: AppSize.s15,
-                            fontWeight: AppFontWeight.bold,
-                          ),
-                        ),
-                      ],
-                    ),
                   ],
                 ),
               ),

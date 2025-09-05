@@ -9,7 +9,7 @@ class AppLogics {
   ) {
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: content, backgroundColor: bgColor));
+      ..showSnackBar(SnackBar(content: content, backgroundColor: bgColor,));
   }
 
   static void onPasswordVisibilityButton(bool isPasswordVisible) {

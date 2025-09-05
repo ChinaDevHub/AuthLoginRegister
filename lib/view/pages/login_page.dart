@@ -41,6 +41,7 @@ class _LoginPageState extends State<LoginPage> {
     setState(() {
       isLoading = true;
     });
+    Future.delayed(Duration(seconds: 7));
     try {
       final token = await api.login(email, password);
       if (!mounted) return;
@@ -105,7 +106,6 @@ class _LoginPageState extends State<LoginPage> {
                       fontSize: AppSize.s18,
                     ),
                     AppSize.s60.verticalSpace,
-                    //!
                     LoginContent(
                       isLoading: isLoading,
                       onPressed: () async {
@@ -121,7 +121,7 @@ class _LoginPageState extends State<LoginPage> {
                       isPasswordVisible: _isPasswordVisible,
                       onPasswordVisibilityButton: onPasswordVisibilityButton,
                     ),
-                    AppSize.s30.verticalSpace,
+                    AppSize.s50.verticalSpace,
                     Row(
                       crossAxisAlignment: CrossAxisAlignment.center,
                       mainAxisAlignment: MainAxisAlignment.center,

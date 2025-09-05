@@ -113,6 +113,7 @@ class _LoginContentState extends State<LoginContent> {
                     return null;
                   }
                 },
+                obscuringCharacter: '*',
               ),
             ),
             AppSize.s30.verticalSpace,
