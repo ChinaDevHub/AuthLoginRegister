@@ -1,16 +1,65 @@
-# company
+# 🤖 Auth Chat App
 
-A new Flutter project.
+A modern Flutter application with **secure authentication** and an **AI-powered chat system** 🚀
 
-## Getting Started
+Chat with AI seamlessly after logging in — token-based session handling ensures smooth navigation and persistent login.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🔐 User Authentication (Login & Register via API)
+- 💾 Token management with SharedPreferences (auto-login support)
+- ⏳ Splash Screen with smart redirection
+- 💬 AI-powered chat with dynamic responses
+- ⚡ Smooth navigation and clean UI design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📱 Screenshots
+
+📸 **UI Preview**
+
+### 📝 OverView
+
+![Overview](assets/images/overview.png)
+
+### 📝 Splash Screen
+
+![Splash Page](assets/images/splash_page.png)
+
+### 🔐 Login Screen
+
+![Login Page](assets/images/login_page.png)
+![Login Page with error](assets/images/login_page_error.png)
+
+### 🆕 Register Screen
+
+![Register Page](assets/images/register_page%20.png)
+
+### 💬 Chat Screen
+
+![Chat with AI](assets/images/chat_page.png)
+
+---
+
+## 🛠️ Technologies Used
+
+- Design Pattern
+- SSoT(Single Source of Truth)
+- State Management
+- REST API
+- SharedPreferences
+- Data Persistance
+- Material Design
+
+---
+
+## 📦 Installation
+
+```bash
+git clone https://github.com/your-username/auth_chat_app.git
+cd auth_chat_app
+flutter pub get
+flutter run
+```
