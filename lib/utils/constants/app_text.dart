@@ -17,9 +17,9 @@ class AppText {
 
   //Chat Page 
   static const online = 'Online';
-  static const talkToAI = 'AI Assistant ile sohbete baslayin';
-  static const askQuestion = 'Her hansi sualiniz varsa , yaza bilersiniz ';
-  static const typeMessage = 'Mesajinini yazin ...';
+  static const talkToAI = 'What\'s on your mind today?';
+  static const askQuestion = 'If you have any questions, you can write to us';
+  static const typeMessage = 'How can I help you today?';
   static const dontHaveAccount = 'Don\'t you have an account?';
   static const registerNow = 'Register now';
   

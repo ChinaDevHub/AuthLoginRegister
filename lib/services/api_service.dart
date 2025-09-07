@@ -49,9 +49,6 @@ class ApiService {
       debugPrint("register response : ${response.data}");
       debugPrint("register status code : ${response.statusCode}");
       if (response.statusCode == 200 || response.statusCode == 201) {
-        // final token = response.data['token'];
-        // final prefs = await SharedPreferences.getInstance();
-        // await prefs.setString(AppToken.registerToken, token);
         return true;
       }
     } on DioException catch (e) {
